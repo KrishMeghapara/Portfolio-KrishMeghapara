@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <!-- Premium Indigo-to-Purple gradient -->
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .stem-color { fill: #0a0a0a; }
+    @media (prefers-color-scheme: dark) {
+      .stem-color { fill: #ffffff; }
+    }
+  </style>
+  
+  <!-- ==================== LETTER K ==================== -->
+  <!-- Left K stem (y=7 to 25, height: 18px) -->
+  <rect x="1" y="7" width="3" height="18" class="stem-color" rx="0.5"/>
+  <!-- Top diagonal arm -->
+  <path d="M4 15 L9 7 H15 L4 20 Z" class="stem-color"/>
+  <!-- Bottom diagonal arm (indigo gradient) -->
+  <path d="M4 17 L14 25 H9 L4 21 Z" fill="url(#indigoGrad)"/>
+  
+  <!-- ==================== LETTER M ==================== -->
+  <!-- Left M stem (y=7 to 25, height: 18px) -->
+  <rect x="18" y="7" width="3" height="18" class="stem-color" rx="0.5"/>
+  <!-- Right M stem (y=7 to 25, height: 18px) -->
+  <rect x="28" y="7" width="3" height="18" class="stem-color" rx="0.5"/>
+  <!-- Center M slants (indigo gradient) -->
+  <path d="M21 7 L24.5 15.5 L28 7 V11 L24.5 19.5 L21 11 Z" fill="url(#indigoGrad)"/>
+</svg>
